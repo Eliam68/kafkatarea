@@ -22,7 +22,6 @@ public class DispatcherService {
     private final DiskStorageService diskStorage;
 
     public DispatcherService() {
-        // Inicializamos productor de Kafka y utilidades
         this.kafkaProducer = new KafkaProducer<>(KafkaConfig.getProducerProps());
         this.gson = new Gson();
         this.diskStorage = new DiskStorageService();
@@ -65,13 +64,16 @@ public class DispatcherService {
 
             kafkaProducer.send(record, (metadata, exception) -> {
                 if (exception == null) {
-                    logger.info("ENVIADO A KAFKA [Topic: {}] [Id: {}]", metadata.topic(), job.getId());
+                    System.out.println("[KAFKA-PRODUCER] ENVIADO A KAFKA [Topic: " + metadata.topic() + "] [Id: "
+                            + job.getId() + "]");
                 } else {
-                    logger.error("FALLO envío Kafka", exception);
+                    System.err.println("[KAFKA-PRODUCER] FALLO envío Kafka: " + exception.getMessage());
+                    exception.printStackTrace();
                 }
             });
         }).exceptionally(ex -> {
-            logger.error("Error en proceso Kafka", ex);
+            System.err.println("[KAFKA-PRODUCER] Error en proceso Kafka: " + ex.getMessage());
+            ex.printStackTrace();
             return null;
         });
     }

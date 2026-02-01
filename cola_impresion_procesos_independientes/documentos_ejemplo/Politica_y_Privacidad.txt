@@ -1,0 +1,111 @@
+[Last Modified: June 20, 2024]
+
+This privacy policy (“Privacy Policy”) describes how StatsFM B. V. ("stats.fm", “Company”, “we”, “our”, or “us”) collects, uses and discloses certain information, including your personal data, and the choices you can make about that. This Privacy Policy constitutes an integral part of our Terms of Use (“Terms”). Capitalized terms used herein however not defined shall have the meaning assigned to them in our Terms.
+
+This Privacy Policy governs the information we collect when you access or use our Stats.fm mobile, web, and desktop applications (collectively, the “App”) and the free or paid services provided therein (“Services”), or our website: https://stats.fm/ ("website"). The Policy will not govern any activity done offline.
+
+In the event you are a California resident, and the California Consumer Privacy Act (“CCPA”) applies to you – please review our CCPA Privacy Notice. If you are a resident of Colorado, Connecticut, Virginia, or Utah, please refer to Part II of this Privacy Policy for additional information about privacy rights for residents of these U. S. jurisdictions.
+
+1. PRIVACY NOTICE:
+Before we detail the means and purpose of our data practice, please note these three sections below, they detail how you can reach out to us, how will we publish any amendments and who is eligible to use our App and Services:
+
+1. AMENDMENTS:
+We reserve the right to amend this Privacy Policy from time to time, at our sole discretion. The most recent version of the Privacy Policy will always be posted on the website. The updated date of the Privacy Policy will be reflected in the “Last Modified” heading. We will provide notice to you if these changes are material and, where required by applicable law, we will obtain your consent. Any amendments to the Privacy Policy will become effective within 30-days upon the display of the modified Policy. We recommend you review it periodically to ensure that you understand our most updated privacy practices.
+
+2. CONTACT INFORMATION:
+StatsFM B. V., registration number 000046261222, Crommelinbaan 3, 2142 EX Cruquius, the Netherlands ("Controller").
+
+If you have any questions, concerns or complaints regarding this Privacy Policy, or if you wish to exercise your rights, please contact us at:
+
+By Email: dpo@stats.fm.
+By Mail: Crommelinbaan 3, 2142 EX Cruquius, the Netherlands.
+Data Protection Officer "DPO":
+
+The data controller has appointed a data protection officer that can be contacted at: dpo@stats.fm.
+
+UK Data Protection Representative for UK data subjects:
+
+Bt Stats Ltd., company no. 14116765.
+
+Address: 86-90 Paul St. EC2A 4NE, London United Kingdom.
+
+Phone number: +44 1622 37 0886.
+
+Email address: eli@stats.fm.
+
+3. THE INFORMATION WE COLLECT & PURPOSE OF COLLECTION
+You can find here information regarding the purposes for which we process your Personal Data as well as our lawful basis for processing, the definition of “personal” and “non-personal” data and how it is technically processed.
+
+Depending on your interaction with our website, App and Services, certain information will be collected, as further detailed below. We may collect the information, either by automatic means and tracking technologies, or when you voluntarily provide us your information, for example, when you register and create an account.
+
+“Non-Personal Data” - meaning, information which does not identify a specific natural person and cannot reasonably be used for such identification. We collect Non-Personal Data regarding use of the website, App or Services, such as the scope, frequency, time and date you have accessed the website or App, interactions with the content displayed through our website, App or Services, language preference, and other technical information regarding the device used to install. This information is considered as Non-Personal Data when collected on an aggregate basis, or otherwise not combined with any online identifiers.
+“Personal Data” - meaning information that identifies an individual or may with reasonable effort identify an individual. This may include online identifiers such as IP address, name, emails, etc. Personal Data also includes insights based on your preference and behavior, profiling, or other information that is identified with you.
+The table below details the processing of Personal Data, the purpose, lawful basis, and processing operations:
+
+DATA SET	PURPOSE AND OPERATIONS	LAWFUL BASIS
+If you wish to use our App, you will be required to log-in with either your Spotify or Apple Music account (through Spotify or Apple) and connect to our App. We will receive your publicly available information, as you have enabled through such accounts’ settings (e.g., name and email address) (“Account Information”).
+Once you have completed the registration process and connected your Spotify or Apple Music account, you may choose to share additional information about yourself, such as your age and gender. However, please note that sharing this data is not mandatory for using our app.	We will collect such information to create and activate your account and to be able to provide you with the Services.	We process such Account Information based on contract necessity.
+We may collect information regarding your use and your interaction with the App and the Services. Such data may include analytic data, click stream data, interests, etc. (“Usage Data”) which are associated with an online identifier and thus, can be considered Personal Data.	We will collect such information to provide you with the Services, improve the App functionality, measurements, etc.	We process such Usage Data based on our legitimate interests.
+If you choose to use our paid services, the payments will be processed through Apple Pay or Google Pay and Stripe, as applicable (“Payment Providers”). In such event we receive transaction ID or token from the Payment Providers that the payment was made (“Payment Information”). We do not store or process any of credit card or other financial information.	We will collect and use such information in order to enable you to purchase the paid services.	Your Payment Information will be processed according to the applicable Payment Provider policies: Google Pay’s Privacy Policy is available HERE; Apple Pay’s Privacy Policy is available HERE; Stripe’s Privacy Policy is available HERE.
+If you voluntarily contact us following your interest in our Services, support or other inquiries, through the website or by email, you may be required to provide us with certain information such as your full name, email address, and any additional information you decide to share with us (“Contact Information”).	We will use your contact details and save your contact history with us in order to respond to your inquiry, provide you with support, assistance or any other information requested by you.	We process such Contact Information subject to our legitimate interest in order to respond to your inquiry.
+Any communication through our Discord server is subject to Discord's separate Privacy Policy and Terms of Use which we recommend you review.
+If you use our Soulmate Feature, we will be able to profile you based on the music you hear and connect you to other users that have similar taste in music. This feature is optional, you can choose to opt-out at any time.	The profile built solely defines your taste in music, and not your behavior or other information. It is used solely to enable the feature and connect you with other users.	We will process this data based on contract necessity.
+If you chat and text with another user, we recommend not to include any Personal Data, if you do, it will be subject to this privacy policy.	We process such information in order to enable you to chat with other users. Such chat communication shall be retained until you delete them or until you delete your account.	We will process this data based on contract necessity.
+In the event you sign up to receive our newsletter or other marketing materials (“Marketing Materials"), you will be requested to provide your contact details, such as email address.	We will use your email in order to send you our newsletter and other Marketing Materials.	We process such Marketing Materials subject to your consent. You may withdraw consent at any time through the “unsubscribe” link within the email or by contacting us directly.
+On the website, we use our own and third-party cookies, as further detailed below, these cookies provide us with analytic services as well as marketing services. The Personal Data processed is an online identifier, either a cookie agent, the IP address, etc. (“Online Identifiers”).	We will use your Online Identifiers for analytic and marketing purposes.	We will process such data subject to your consent (unless otherwise required by law) through the cookie notice.
+Please note that, the actual processing operation per each purpose of use and lawful basis detailed in the table above, may differ. Such processing operation usually includes set of operations, made by automated means, such as collection, storage, use, disclosure by transmission, erasure, or destruction. Transfer of personal data to third party countries as further detailed in the Data Transfer Section is based on the same lawful basis as stipulated in the table above.
+
+In addition, we may use certain Personal Data to prevent potentially prohibited or illegal activities, fraud, misappropriation, infringements, identity thefts and any other misuse of the Services and to enforce the Terms, as well as to protect the security or integrity of our databases and the Services, and to take precautions against legal liability. Such processing is based on out legitimate interests.
+
+4. HOW WE COLLECT INFORMATION
+According to the nature of your interaction with our Services, we may collect information as follows:
+
+Automatically – we may use cookies, SDKs and similar tracking technologies (as elaborated in the Tracking Technologies Section below) to gather some information automatically when you access the website.
+Provided by you voluntarily – we will collect information if and when you choose to provide us with information, such as when you contact us or share user generated content on our chat feature.
+5. COOKIES AND SIMILAR TRACKING TECHNOLOGIES
+We use “cookies” and similar tracking technologies such as software developer kits (“SDK”) on our App and Services. A cookie is a small text file that a website places and stores on your device while you are viewing a website. These tracking technologies are very helpful and can be used for various purposes. These purposes include: (i) allowing you to navigate between pages efficiently; (ii) enabling automatic activation of certain features; (iii) remembering your preferences; and (iv) making the interaction between you and our Services quicker and easier. The SDKs and cookies create the opportunity to enhance the App and Services with more functionality, and are further used for performance and analytics purposes (for example, allow us to count visits and traffic sources so we can measure and improve the performance of our Services and marketing campaigns, help us to know which features are the most and least popular, etc.), as well as for marketing and targeting purposes.
+
+The specific cookies, SDK and similar tracking technologies we currently use, purpose of use, their privacy policy and opt-out controls are set forth in the table below:
+
+COOKIE/SDK/API	PURPOSE	PRIVACY POLICY
+Google Analytics
+Google AdMob	Analytical & Measurement	www.google.com/policies/privacy/partners
+https://policies.google.com/technologies/managing?hl=en
+https://tools.google.com/dlpage/gaoptout
+For additional information regarding our use of Google products, click here.
+ironSource	Providing the services	https://www.is.com/privacy-policy/
+Purchasely	Providing the services	https://www.purchasely.com/privacy-policy
+Facebook	Providing the Services	https://www.facebook.com/privacy/policy/
+Spotify	Providing the Services	https://www.spotify.com/us/legal/privacy-policy/
+Apple Music & Apple ID	Providing the services & Registration	https://www.apple.com/legal/privacy/
+Firebase	Analytical & Providing the services	https://firebase.google.com/support/privacy
+Note that, some cookies or tracking technologies are classified as “strictly necessary” – meaning, necessary for our Services to function and cannot be switched off. Where we use third-party advertising cookies, such third-party may independently collect, through the use of such tracking technologies, Personal Data and may combine such information with other information they have independently collected relating to your online activities across their network of websites, for the purpose of enhanced targeting functionality and delivering personalized ads, as well as providing aggregated analytics related to the performance of our advertising campaign you interacted with. These third parties collect and use this information under their own privacy policies.
+
+Most browsers will allow you to erase cookies from your computer’s hard drive, block acceptance of cookies, or receive a warning before a cookie is stored. You may set your browser to block all cookies, including cookies associated with our website, or to indicate when a cookie is being used by us, by adjusting the privacy and security settings of your web browser. You may further use your device setting to change your preferences as for tracking technologies and data collection through the App. Please refer to the support page of your browser or device to learn more about how you can adjust your privacy and security settings. Please note that once you choose to opt out or disable cookies, some features of the Services may not operate properly and your online experience may be limited.
+
+6. DATA SHARING – CATEGORIES OF RECIPIENTS WE SHARE PERSONAL DATA WITH
+We share your data with third parties, including with trusted partners or service providers that help us provide and improve our Services:
+
+CATEGORY OF RECIPIENT	DATA THAT WILL BE SHARED	PURPOSE OF SHARING
+Trusted agents and service providers	All data, as needed and applicable to the services provides.	We may disclose Personal Data to our trusted agents (such as legal counsel) and service providers (including, but not limited to, Cloud providers, Google Analytics, Firebase Crashlytics, CRM provider, etc.) so that they can perform the requested services on our behalf. These providers are prohibited from using your Personal Data for any purposes other than providing us with requested services. When we share information with services providers, we ensure they only have access to such information that is strictly necessary for us to provide the Services. These parties are required to secure the data they receive and to use the data for pre-agreed purposes only while ensuring compliance with all applicable data protection regulations (such service providers may use other non-personal data for their own benefit).
+Subsidiaries and affiliated companies or any acquirer of our business	All data	We may share Personal Data, internally within our group or in in the event of a corporate transaction (e.g., sale of a substantial part of our business, merger, consolidation, or asset sale). In the event of the above, our affiliated companies or acquiring company will assume the rights and obligations as described in this Policy.
+Legal and law enforcement	Subject to law enforcement authority request.	We may disclose certain data to law enforcement, governmental agencies, or authorized third parties, in response to a verified request relating to terror acts, criminal investigations or alleged illegal activity or any other activity that may expose us, you, or any other user to legal liability, and solely to the extent necessary to comply with such purpose.
+Where we share Personal Data with services providers and partners, we ensure they only have access to such information that is strictly necessary in order for us to provide the Services. These parties are required to secure the data they receive and to use the data for pre-agreed purposes only, while ensuring compliance with all applicable data protection regulations (such service providers may use other non-personal data for their own benefit).
+
+7. INTERNATIONAL DATA TRANSFER
+Our databases are currently located in Germany.
+
+Any Personal Data you provide us may be transferred to and processed in countries other than the country from which you accessed the Services. If you are a resident of the European Economic Area (“EEA“) we will take appropriate measures to ensure that your Personal Data receives an adequate level of data protection upon its transfer outside of the EEA. If you are a resident of a jurisdiction where the transferring of your Personal Data requires your consent, then your consent to this Privacy Policy includes your express consent for such data transfer.
+
+8. DATA RETENTION
+The Personal Data we do collect and store, will be retained according to the following criteria: (i) purpose of collection: unless otherwise specified, we retain Personal Data as long as it is necessary and relevant for us to achieve the purposes for which it was collected; (ii) compliance with our legal obligations: we retain Personal Data where we are required to do so in accordance with legal, regulatory, tax or accounting requirements; (iii) dispute, claims and legal proceedings: we retain Personal Data where needed for us to have an accurate record of your dealings with us in the event of any complaints or challenges, and if we reasonably believe there is a prospect of litigation relating to your information or dealings. We may at our sole discretion, delete or amend information from our systems, without notice to you, once we deem it is no longer necessary for such purposes.
+
+9. SECURITY
+We implement extensive security measures to reduce the risks of damage, loss of information and unauthorized access or misuse of Personal Data. We implement appropriate data collection, storage and processing practices and security tools to protect personal data against unauthorized access, alteration, disclosure or destruction. You should be aware that no security measures are completely fail-proof, and it is impossible to prevent any and all threats to the security of data and systems. Therefore, you should be aware that any processing of digital Personal Data holds certain inherent risks, and we cannot guarantee that our services and databases will be immune to any wrongdoings, malfunctions, unauthorized interceptions or access, malware attacks or other kinds of abuse and misuse. As the security of information depends in part on the security of the computer, device or network you use to communicate with us and the security you use to protect your user's name and passwords, please make sure to respond appropriately to protect this information.
+
+Our data processing activities are made in various territories. Where we transfer your Personal Data out of your jurisdiction, we will take appropriate measures to ensure it is transferred in a secure and protected manner.
+
+10. PRIVACY RIGHTS
+We acknowledge that different people have different privacy concerns and preferences. Our goal is to be clear about what Personal Data we collect, so that you can make meaningful choices about how it is used. We provide you with the ability to exercise certain choices, rights and controls in connection with your information, which depends on your relationship with Stats.fm, your jurisdiction and the applicable data protection laws that apply to you. The table below details some of the principal rights that may apply to (subject to your jurisdiction and additional conditions), how you can exercise them, as well as how you may appeal a decision we take in this regard.
+
+Note that, as further explained below, some of your rights can be exercised independently through your browser settings, app settings, etc., and to exercise certain rights – you will be requested to submit your request by filling out the Data Subject Request (“DSR”) form available HERE, and send it to our DPO at: dpo@stats.fm.

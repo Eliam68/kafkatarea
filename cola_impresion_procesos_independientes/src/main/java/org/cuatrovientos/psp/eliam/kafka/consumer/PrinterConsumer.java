@@ -39,7 +39,7 @@ public abstract class PrinterConsumer implements Runnable {
 
     @Override
     public void run() {
-        logger.info("IMPRESORA INICIADA [{}] - Escuchando {}", printerId, topic);
+        System.out.println("IMPRESORA INICIADA [" + printerId + "] - Escuchando " + topic);
         try {
             while (running) {
                 // Polling de 1 segundo
@@ -49,11 +49,18 @@ public abstract class PrinterConsumer implements Runnable {
                     processRecord(record);
                 }
             }
+        } catch (org.apache.kafka.common.errors.WakeupException | org.apache.kafka.common.errors.InterruptException e) {
+            // Se ignoran errores de interrupción durante el apagado
         } catch (Exception e) {
-            logger.error("O no error en impresora " + printerId, e);
+            System.err.println("Error en impresora " + printerId + ": " + e.getMessage());
+            e.printStackTrace();
         } finally {
-            consumer.close();
-            logger.info("Impresora {} apagada.", printerId);
+            try {
+                consumer.close();
+            } catch (Exception e) {
+                // Ignorar errores al cerrar
+            }
+            System.out.println("Impresora " + printerId + " apagada.");
         }
     }
 
@@ -62,7 +69,8 @@ public abstract class PrinterConsumer implements Runnable {
             String jsonJob = record.value();
             ProcessedJob job = gson.fromJson(jsonJob, ProcessedJob.class);
 
-            logger.info("[{}] IMPRIMIENDO Trabajo '{}' ({} pgs)", printerId, job.getTitulo(), job.getTotalPaginas());
+            System.out.println("[" + printerId + "] IMPRIMIENDO Trabajo '" + job.getTitulo() + "' ("
+                    + job.getTotalPaginas() + " pgs)");
 
             // Simular impresión guardando en disco
             savePrintJob(job);
